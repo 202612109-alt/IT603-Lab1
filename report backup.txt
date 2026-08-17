@@ -1,0 +1,3 @@
+This is my original report.
+This file contains basic Linux information 
+Thu is an additional line in the backup file.
